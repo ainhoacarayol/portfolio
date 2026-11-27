@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fashion Magazine · Ainhoa Carayol</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600&family=Instrument+Serif:ital@1&display=swap">
+<style>
+:root{--bg:#0a0a0a;--fg:#fff;--mute:rgba(255,255,255,.55);color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--fg);font-family:Inter,Arial,sans-serif;font-weight:500;text-transform:uppercase;padding:0 max(16px,env(safe-area-inset-right,0px)) 100px max(16px,env(safe-area-inset-left,0px))}
+header{max-width:1100px;margin:0 auto;padding:clamp(40px,8vw,90px) 0 30px}
+h1{font-weight:600;font-size:clamp(32px,6vw,72px);letter-spacing:-.05em;line-height:1}
+h1 span{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter-spacing:-.03em}
+p{color:var(--mute);font-size:14px;margin-top:14px;max-width:560px;line-height:1.5}
+.pdf{display:inline-block;margin-top:20px;padding:9px 16px;border-radius:99px;background:rgba(255,255,255,.1);color:#fff;text-decoration:none;font-size:14px}
+main{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+main img{width:100%;height:auto;display:block;background:#fff}
+main img.solo{grid-column:1/-1;max-width:50%;justify-self:center}
+.back{position:fixed;left:max(20px,env(safe-area-inset-left,0px));bottom:max(20px,env(safe-area-inset-bottom,0px));padding:10px 16px;border-radius:99px;background:rgba(40,40,42,.88);color:#f5f5f7;font-size:14px;text-decoration:none;border:1px solid rgba(255,255,255,.15);backdrop-filter:blur(12px);text-transform:none}
+@media(max-width:600px){main{grid-template-columns:1fr}main img.solo{max-width:100%}}
+</style></head><body>
+<header><h1>Fashion <span>Magazine</span></h1><p>Editorial spread exercise: layout, type and image. Images by Unsplash.</p><a class="pdf" href="revista.pdf" target="_blank" rel="noopener">Open PDF ↗</a></header>
+<main>
+<img alt="Page 1" loading="lazy" src="p-01.jpg">
+<img alt="Page 2" loading="lazy" src="p-02.jpg">
+<img alt="Page 3" loading="lazy" src="p-03.jpg">
+<img alt="Page 4" loading="lazy" src="p-04.jpg">
+<img alt="Page 5" loading="lazy" src="p-05.jpg">
+<img alt="Page 6" loading="lazy" src="p-06.jpg">
+<img alt="Page 7" loading="lazy" src="p-07.jpg">
+<img alt="Page 8" loading="lazy" src="p-08.jpg">
+<img alt="Page 9" loading="lazy" src="p-09.jpg">
+<img alt="Page 10" loading="lazy" src="p-10.jpg">
+</main>
+<a id="b" class="back" href="../">← Volver al portfolio</a>
+<script>try{if(document.referrer)document.getElementById("b").href=document.referrer}catch(e){}</script>
+</body></html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecondSelf Core — Apple Ecosystem (Speculative)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="apple-nav">
+        <div class="nav-content">
+            <span class="logo" onclick="switchTab('hero')"> SecondSelf</span>
+            <nav>
+                <button class="nav-link active" onclick="switchTab('hero')">Core</button>
+                <button class="nav-link" onclick="switchTab('especificaciones')">Especificaciones</button>
+                <button class="nav-link" onclick="switchTab('testimonios')">Impacto Social</button>
+                <button class="nav-link" onclick="switchTab('test')">Simulador AI</button>
+            </nav>
+        </div>
+    </header>
+
+    <main id="tab-hero" class="tab-section active">
+        <section class="hero-container">
+            <span class="hero-tagline">Presentamos SecondSelf Core</span>
+            <h1 class="hero-title">Tu identidad.<br><span class="gradient-text">Ininterrumpida.</span></h1>
+            <p class="hero-description">El primer wearable neuro-sincronizado del mundo. Aprende tu comportamiento, automatiza tu presencia social y laboral, y te sustituye cuando la realidad exige demasiado. Diseñado para el año 2035.</p>
+            <div class="hero-cta">
+                <button class="apple-btn" onclick="switchTab('test')">Probar el simulador</button>
+                <a href="#" class="apple-link" onclick="switchTab('especificaciones')">Ver cómo funciona <span>&gt;</span></a>
+            </div>
+            
+            <div class="product-showcase">
+                <div class="wearable-mockup">
+                    <div class="core-light"></div>
+                </div>
+                <p class="image-caption">SecondSelf Core v1.0 — Acabado en Titanio Líquido y Vidrio Inteligente.</p>
+            </div>
+        </section>
+    </main>
+
+    <main id="tab-especificaciones" class="tab-section">
+        <section class="specs-container">
+            <h2 class="section-title">Ingeniería del "Yo Digital".</h2>
+            <p class="section-subtitle">Una obra de arte conceptual que desafía los límites de la autonomía humana.</p>
+            
+            <div class="specs-grid">
+                <div class="spec-card">
+                    <div class="spec-image-placeholder network-mesh"></div>
+                    <h3>Clonación de Tono Conductual</h3>
+                    <p>Monitoreo constante de tus correos, chats y entonación de voz. Tu clon no simula responder; responde exactamente como tú lo harías, pero sin tus sesgos emocionales de fatiga.</p>
+                </div>
+                <div class="spec-card">
+                    <div class="spec-image-placeholder data-stream"></div>
+                    <h3>Integración Autárquica</h3>
+                    <p>Totalmente compatible con redes de productividad laboral. El dispositivo puede asistir a reuniones holográficas por ti utilizando síntesis de voz en tiempo real profunda.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <main id="tab-testimonios" class="tab-section">
+        <section class="testimonios-container">
+            <h2 class="section-title">Cambió sus vidas. Ahora viven en la nube.</h2>
+            
+            <div class="grid-testimonios">
+                <div class="card">
+                    <p class="quote">"Al principio me ahorraba correos de clientes pesados. Ahora, mi clon gestiona todo el departamento de diseño. La empresa lo prefiere a él; es un 400% más eficiente y nunca pide vacaciones."</p>
+                    <span class="author">— Alex R., Diseñador de Producto Automatizado</span>
+                </div>
+                <div class="card">
+                    <p class="quote">"Mi SecondSelf tuvo una cena digital de aniversario con el SecondSelf de mi pareja. Los informes de afinidad post-cena indicaron un 98% de éxito romántico. Yo me quedé jugando a la consola."</p>
+                    <span class="author">— Elena M., Desarrolladora Senior Optimizada</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <main id="tab-test" class="tab-section">
+        <section class="test-container">
+            <h2 class="section-title">Simulador de Fricción Social</h2>
+            <p class="section-subtitle">Comprueba en tiempo real cuánta energía estás desperdiciando por el simple hecho de ser humano.</p>
+            
+            <div class="quiz-box" id="quiz-container">
+                <p class="quiz-question">Tu jefe te envía un mensaje un domingo por la tarde: <em>"Necesito el reporte de métricas listo en una hora"</em>. ¿Qué haces?</p>
+                <div class="quiz-options">
+                    <button class="option-btn" onclick="procesarRespuesta(true)">
+                        <strong>Opción Humana:</strong> Sentir ansiedad, cancelar tus planes, redactar el correo con frustración y perder tu tarde de descanso.
+                    </button>
+                    <button class="option-btn" onclick="procesarRespuesta(false)">
+                        <strong>Opción Core:</strong> Permitir que la IA intercepte el mensaje, genere un reporte optimizado con datos simulados y responda con un tono corporativo impecable en 0.2 segundos.
+                    </button>
+                </div>
+            </div>
+
+            <div id="quiz-result" class="result-box hidden"></div>
+        </section>
+    </main>
+
+    <a id="back-portfolio" class="back-portfolio" href="../">← Volver al portfolio</a>
+    <script src="script.js"></script>
+    <script>try{if(document.referrer)document.getElementById("back-portfolio").href=document.referrer}catch(e){}</script>
+</body>
+</html>
